@@ -15,3 +15,4 @@ So what if a hacker gets the hash of your password? As long as your password is 
 ### Sources
 * <a href="https://youtu.be/FYfMZx2hy_8">J4vv4D's Video</a>
 * <a href="https://crackstation.net/hashing-security.htm#normalhashing">CrackStation.com</a>
+* <a href="http://www.xorbin.com/tools/sha256-hash-calculator">SHA-256 Calculator</a>
