@@ -10,3 +10,8 @@ An example of a hash using SHA256 is "hunter2" produces the hash f52fbd32b2b3b86
 
 <h2>Salting</h2>
 So what if a hacker gets the hash of your password? As long as your password is hard to guess (see Password Tips) a brute force attack will take a long time to guess your password to the point where it's not worth the time. But if your password contains only words it will be fairly trivial for a program like hydra to guess. This is where salting comes in. To prevent your passwords form being guessed websites will add "salt" to your password such as a string of random characters that only the website knows. now your password will produce an entirely different hash and is a lot harder for a brute force algorithm to guess.
+
+
+### Sources
+* <a href="https://youtu.be/FYfMZx2hy_8">J4vv4D's Video</a>
+* <a href="https://crackstation.net/hashing-security.htm#normalhashing">CrackStation.com</a>
